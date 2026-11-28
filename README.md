@@ -20,6 +20,12 @@ Source: Art Institute of Chicago open access collection (CC0) and WikiArt.
 - Alphonse Mucha, *The Four Seasons* (1897)
 - Alphonse Mucha, *The Times of the Day* (1899)
 - Alphonse Mucha, *The Arts: Dance* (1898)
+- Alphonse Mucha, *Fruit* (1897)
+- Katsushika Hokusai, *Shore of Tago Bay, Ejiri at Tokaido* (1832)
+- Katsushika Hokusai, *Ejiri in Suruga Province* (1832)
+- Katsushika Hokusai, *Cranes*, from *Quick Lessons in Simplified Drawing* (1823)
+- Pablo Picasso, *Seven Ballerinas* (1919), public domain in the US
+- Norman Rockwell, *Girl Running with Wet Canvas* (1930), public domain in the US
 
 ## Copyrighted, used for personal display
 
